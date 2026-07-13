@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto — Zen Flow</title>
+  <meta name="description" content="Hablemos por WhatsApp. Conocé cómo Zen Flow puede ordenar tu depósito.">
+  <link rel="icon" type="image/png" href="../assets/img/z-icon.png">
+  <meta property="og:title" content="Contacto — Zen Flow">
+  <meta property="og:description" content="Hablemos por WhatsApp. Conocé cómo Zen Flow puede ordenar tu depósito.">
+  <meta property="og:image" content="https://www.zenflow.com.ar/assets/img/og-image.png">
+  <meta property="og:url" content="https://www.zenflow.com.ar/contacto/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../"><img src="../assets/img/logo-stacked.png" alt="Zen Flow"></a>
+    <div class="nav-links">
+      <a href="../">Inicio</a>
+      <a href="../comofunciona/">Cómo funciona</a>
+      <a href="./" class="active">Contacto</a>
+    </div>
+    <span></span>
+  </div>
+</nav>
+
+<main class="contact">
+  <h1>Contacto</h1>
+  <p class="wsp-title">Hablemos por whatsapp</p>
+  <a class="btn-wsp" href="https://wa.me/5492236244791?text=Hola%2C%20quiero%20saber%20un%20poco%20m%C3%A1s%20sobre%20ZenFlow%20y%20c%C3%B3mo%20funciona." target="_blank" rel="noopener">Enviar mensaje</a>
+
+  <form id="contact-form">
+    <p>Dejanos tus datos y te escribimos</p>
+    <label for="f-name">Tú nombre</label>
+    <input id="f-name" name="name" type="text" required>
+    <label for="f-contact">Whatsapp o mail</label>
+    <input id="f-contact" name="contact" type="text" required>
+    <label for="f-msg">Mensaje (opcional)</label>
+    <textarea id="f-msg" name="message" placeholder="Hola, quiero saber un poco más sobre ZenFlow y cómo funciona."></textarea>
+    <div class="form-actions">
+      <button class="btn-submit" type="submit">Enviar</button>
+    </div>
+  </form>
+
+  <div class="instagram">
+    <h2>SEGUINOS EN INSTAGRAM</h2>
+    <a href="https://www.instagram.com/zenflow.wms/" target="_blank" rel="noopener">
+      <img src="../assets/img/qr-instagram.png" alt="Código QR del Instagram @zenflow.wms">
+    </a>
+    <a class="btn-dark" href="https://www.instagram.com/zenflow.wms/" target="_blank" rel="noopener">Ir a Instagram</a>
+  </div>
+</main>
+
+<script>
+  // El formulario abre WhatsApp con los datos precargados (sin backend).
+  document.getElementById('contact-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('f-name').value.trim();
+    var contact = document.getElementById('f-contact').value.trim();
+    var msg = document.getElementById('f-msg').value.trim() ||
+      'Hola, quiero saber un poco más sobre ZenFlow y cómo funciona.';
+    var text = msg + '\n\nNombre: ' + name + '\nContacto: ' + contact;
+    window.open('https://wa.me/5492236244791?text=' + encodeURIComponent(text), '_blank');
+  });
+</script>
+
+</body>
+</html>
