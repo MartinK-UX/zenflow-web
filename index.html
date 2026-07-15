@@ -54,13 +54,33 @@
     <h2>Simplificamos la<br>gestión de tu depósito</h2>
     <a class="btn" href="comofunciona/">Conocé como funciona <span class="arrow">→</span></a>
   </div>
-  <div class="diagram">
-    <img class="z" src="assets/img/z-icon-lg.png" alt="Zen Flow WMS">
-    <div class="chip c1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17a4 4 0 1 1 .6-7.96 5.5 5.5 0 0 1 10.63 1.9A3.5 3.5 0 0 1 17.5 17z"/></svg></span><div>Tú ERP<small>Integración</small></div></div>
-    <div class="chip c2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><div>Catálogo de productos<small>Stock</small></div></div>
-    <div class="chip c3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6h15l-1.5 8h-12z"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg></span><div>Preparación de pedidos<small>Picking</small></div></div>
-    <div class="chip c4"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v3h16v-3"/></svg></span><div>Ingreso de mercadería</div></div>
-    <div class="chip c5"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div>Posiciones</div></div>
+  <div class="flowmap">
+    <svg class="wires" viewBox="0 0 640 560" aria-hidden="true">
+      <path d="M298 62 V138"/>
+      <path d="M397 176 H484 Q492 176 492 184 V300"/>
+      <path d="M298 214 V246 Q298 254 290 254 H168 Q160 254 160 262 V300"/>
+      <path d="M160 364 V446"/>
+    </svg>
+    <div class="fnode" style="left:37%; top:0;">
+      <span class="tile dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 18a4.5 4.5 0 1 1 .7-8.95A6 6 0 0 1 19.4 11.1 3.8 3.8 0 0 1 18.2 18z"/><path d="M12 15v-4.5m0 0l-2.2 2.2m2.2-2.2l2.2 2.2"/></svg></span>
+      <div><b>Tú ERP</b><small>Integración</small></div>
+    </div>
+    <div class="fcard" style="left:32%; top:24.6%;">
+      <img src="assets/img/z-icon.png" alt="">
+      <div><b>Zen Flow</b><small>WMS</small></div>
+    </div>
+    <div class="fnode" style="left:72.2%; top:53.9%;">
+      <span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 21V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16"/><path d="M4 11h16M4 16h16M9 3v8M15 11v5"/></svg></span>
+      <div><b>Catálogo de<br>productos</b><small>Stock</small></div>
+    </div>
+    <div class="fnode" style="left:20.3%; top:53.9%;">
+      <span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/><path d="M16 2v4"/></svg></span>
+      <div><b>Ingreso de<br>mercadería</b><small>Posiciones</small></div>
+    </div>
+    <div class="fnode" style="left:20.3%; top:80%;">
+      <span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2"/><path d="M7 12h10M7 8.5h6M7 15.5h8"/></svg></span>
+      <div><b>Preparación<br>de pedidos</b><small>Picking</small></div>
+    </div>
   </div>
 </section>
 
@@ -160,7 +180,7 @@
   <p class="sub">Sumar tecnología en tus operaciones son los que te permiten estar a la altura dentro de una industria que no para de crecer y perfeccionarse.</p>
   <div class="numbers-grid">
     <div class="numbers-col save">
-      <h3>Ahorrá recursos</h3>
+      <h3><svg class="deco" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><ellipse cx="62" cy="66" rx="36" ry="28"/><path d="M48 32l18 0" transform="rotate(-8 57 32)"/><circle cx="25" cy="64" r="7"/><path d="M44 92v10M82 92v10M94 42q10-10 16-4"/><circle cx="46" cy="56" r="2.4" fill="currentColor"/></svg>Ahorrá recursos</h3>
       <ul>
         <li><strong>Menos devoluciones y reentregas</strong><span>Evitás transportes extra y reprocesos</span></li>
         <li><strong>Menos caminata innecesaria</strong><span>El picker recorre menos y rinde más</span></li>
@@ -170,7 +190,7 @@
       </ul>
     </div>
     <div class="numbers-col earn">
-      <h3>Maximizá ganancias</h3>
+      <h3><svg class="deco" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="M24 34v52M48 52v34M72 64v22"/><path d="M18 100q46 8 84-52M92 42l12 4-6 12"/></svg>Maximizá ganancias</h3>
       <ul>
         <li><strong>Más pedidos por día</strong><span>Aumentás la capacidad sin sumar personal</span></li>
         <li><strong>Clientes más satisfechos</strong><span>Mejora la percepción de la marca</span></li>
